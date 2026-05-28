@@ -1,0 +1,6 @@
+{
+  "name": "claude-pr-toolkit",
+  "description": "PR作成からGeminiレビュー対応ループまでを自動化するスラッシュコマンドとサブエージェント群",
+  "version": "0.1.0",
+  "keywords": ["pull-request", "github", "gemini", "code-review", "automation"]
+}

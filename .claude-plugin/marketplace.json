@@ -1,0 +1,13 @@
+{
+  "name": "claude-pr-toolkit",
+  "owner": {
+    "name": "y_yagi"
+  },
+  "plugins": [
+    {
+      "name": "claude-pr-toolkit",
+      "source": ".",
+      "description": "PR作成 → CI待機 → Geminiレビュー対応ループまでを自動化する。pr-precheck / pr-creator / pr-reviewer の3つのサブエージェントを内包"
+    }
+  ]
+}
