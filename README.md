@@ -28,10 +28,8 @@ PR作成からGeminiレビュー対応ループまでを自動化する [Claude 
 
 ### 方法1: GitHub からインストール
 
-このリポジトリを GitHub に push 後:
-
 ```
-/plugin marketplace add <owner>/<repo>
+/plugin marketplace add havaslabo/claude-pr-toolkit
 /plugin install claude-pr-toolkit
 ```
 
